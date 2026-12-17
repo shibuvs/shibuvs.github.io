@@ -428,3 +428,29 @@
 .testimonial-carousel .owl-dot.active::after {
     background: var(--primary);
 }
+
+/*** Skill tags ***/
+.skill-tag {
+    display: inline-block;
+    margin: 0 6px 6px 0;
+    padding: 3px 10px;
+    border: 1px solid var(--primary);
+    border-radius: 20px;
+    font-size: 13px;
+    color: var(--dark);
+}
+
+.project-card {
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+@media (max-width: 575.98px) {
+    #about .years .display-1 {
+        font-size: 6rem;
+        line-height: 6rem;
+    }
+}
